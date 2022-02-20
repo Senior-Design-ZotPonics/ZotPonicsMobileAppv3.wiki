@@ -13,6 +13,7 @@
 _OR_ [Run on physical device](https://developer.android.com/studio/run/device)
 
 # Running Emulator
+* [Android Studio](https://developer.android.com/training/basics/firstapp/running-app)
 * [Command Line/Terminal](https://developer.android.com/studio/run/emulator-commandline)
     * In command line or terminal, cd to flutter directory
     * Run `flutter emulators` to view available emulators
@@ -20,7 +21,6 @@ _OR_ [Run on physical device](https://developer.android.com/studio/run/device)
     * Select emulator in Android Studio
     * Update your code, see live changes on emualator
     * ctrl-c in command line/terminal to shut down the emulator
-* [Android Studio](https://developer.android.com/training/basics/firstapp/running-app)
 
 # Exporting the App
 * From main mobile app directory, find ...\build\app\outputs\apk\app.apk and copy that file onto an Android phone
