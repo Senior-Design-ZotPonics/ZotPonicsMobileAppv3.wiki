@@ -1,13 +1,8 @@
 # Grow Guide
-Start at home page
-Click through each grow guide
+The ZotPonics mobile app offers a Grow Guide for the user to learn more about hydroponics and its benefits. To view the Grow Guide, visit the ZotPonics mobile app and click on the "?" in the top right corner. This will lead you to a page with four different sections that go over hydroponics and how to maintain the ZotPonics system. The four sections include: What is hydroponics?, Getting started, Hydroponic gardening, and System maintenance. 
 
 # Search Engine
-Start at home page
-Search by shelf number “2”
-Cancel search
-Search by plant type “Lettuce”
-Cancel search
+On the home page of the mobile app, you will notice that there are three shelves, with each shelf storing its own plants. To search through shelves by shelf number or plants, click on the search bar at the top of the screen. From here, you can search for a specific shelf or plant. This will allow the user to easily find the shelf they are looking for.
 
 # Plant Statistics
 Start at home page
