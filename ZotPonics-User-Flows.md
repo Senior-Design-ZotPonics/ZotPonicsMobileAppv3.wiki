@@ -26,12 +26,7 @@ Click “Save”
 Show that the value has updated
 
 # Plant Profile Page
-Click on “Profiles” at the bottom right
-View list of plant profiles
-Add a new plant - “Onion” and set plant type to “Vegetable”
-Order plants by A-Z
-Filter through plants by plant type “Vegetable”
-Delete the plant profile
+From the shelf settings page, click on "Profiles" at the bottom right corner. Here, you will see the list of plants on the current shelf. On this screen, you can add or delete shelves using the buttons at the bottom. When adding a shelf, you must specify the plant type - Vegetable, Fruit, or Other. You can also filter through or sort the plant profiles for each shelf. To do this, simply use the dropdowns at the top of the screen. You may filter by plant type or order the plants in chronological or reverse chronological order. 
 
 # Social Media Share Feature
 Return to Shelf Settings Page
