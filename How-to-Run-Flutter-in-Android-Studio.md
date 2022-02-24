@@ -5,6 +5,7 @@
    * [Windows](https://docs.flutter.dev/get-started/install/windows#update-your-path)
    * [Mac](https://docs.flutter.dev/get-started/install/macos#update-your-path)
 * In Android Studio, ensure that File -> Settings -> Languages & Frameworks -> Dart -> Dart SDK path: FLUTTER_DIRECTORY\bin\cache\dart-sdk
+   * Note: If cloning the project from Git, you may need to manually install the Flutter and Dart plugins before this options shows up. To do this, go to File -> Settings -> Plugins, then search for and install "Flutter" by flutter.dev. This will also install the Dart plugin.
 * In Android Studio, ensure that File -> Settings -> Appearance & Behavior -> System Settings -> Android SDK
 * Android SDK is saved in U:\Users\USER\AppData\Local\Android for Windows
 * For Windows (this step is not needed for Mac), under SDK Tools download Android Emulator Hypervisor Driver for AMD Processors
